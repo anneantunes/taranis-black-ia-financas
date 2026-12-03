@@ -26,7 +26,7 @@ Estimativas indicativas, sujeitas à validação em pilotos. Não são resultado
 - [Canva IA](https://github.com/user-attachments/files/35829169/taranis-aicanvas-annerezende.pdf)
 - [Política de IA](https://github.com/user-attachments/files/35829249/Taranis.Black.Politica.de.IA.Responsavel.pdf)
 - [Resumo Executivo](https://github.com/user-attachments/files/35829176/Resumo.Executivo.Taranis.Black_v1.pdf)
-- [Taranis Black _ DRE Orçado x Realizado 2.html](https://github.com/user-attachments/files/35829287/Taranis.Black._.DRE.Orcado.x.Realizado.2.html)
+- [DASH - DRE Orçado x Realizado](https://github.com/user-attachments/files/35829287/Taranis.Black._.DRE.Orcado.x.Realizado.2.html)
 
 ## O que aprendi
 Antes de qualquer automação, o gargalo era a falta de uma matriz de alçadas. Mapear o processo mudou a prioridade dos casos de uso, sendo necessário classificar por tipo de IA e pelo nível de supervisão humana de cada caso. Definir as ferramentas de fluxo de aprovação, a proteção de dados e a governança de IA.
