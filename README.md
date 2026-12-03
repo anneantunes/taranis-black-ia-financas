@@ -29,6 +29,4 @@ Estimativas indicativas, sujeitas à validação em pilotos. Não são resultado
 - [Taranis Black _ DRE Orçado x Realizado 2.html](https://github.com/user-attachments/files/35829287/Taranis.Black._.DRE.Orcado.x.Realizado.2.html)
 
 ## O que aprendi
-Antes de qualquer automação, o gargalo era a falta de uma matriz de alçadas. Mapear o processo mudou a prioridade dos casos de uso, sendo necessário classificar por tipo de IA e pelo nível de supervisão humana de cada caso. Definir as ferramentas de fluxo de aprovação, a proteção de dados e
-
- a governança de IA.
+Antes de qualquer automação, o gargalo era a falta de uma matriz de alçadas. Mapear o processo mudou a prioridade dos casos de uso, sendo necessário classificar por tipo de IA e pelo nível de supervisão humana de cada caso. Definir as ferramentas de fluxo de aprovação, a proteção de dados e a governança de IA.
