@@ -23,7 +23,7 @@ A IA recomenda; a pessoa responsável decide.
 Estimativas indicativas, sujeitas à validação em pilotos. Não são resultados medidos.
 
 ## Entregas
-- [Diagrama de Ishikawa 6M](link)
+- [Diagrama de Ishikawa 6M](https://github.com/anneantunes/taranis-black-ia-financas/blob/main/ishikawa_taranis_pb.png)
 - [Canva IA](https://github.com/user-attachments/files/35829169/taranis-aicanvas-annerezende.pdf)
 - [Política de IA](https://github.com/user-attachments/files/35829249/Taranis.Black.Politica.de.IA.Responsavel.pdf)
 - [Resumo Executivo](https://github.com/user-attachments/files/35829176/Resumo.Executivo.Taranis.Black_v1.pdf)
